@@ -26,6 +26,8 @@ Paste reel-kit/ChatGPT/Ascelstack-Gameplay.md into a chat and request a topic. C
 
 Open this repository in Antigravity and invoke /ascelstack-gameplay with a topic. The project skill lives in .agents/skills/ascelstack-gameplay. The CLI must have local shell access.
 
+The default Kokoro Heart voice uses 0.88 speed and a 0.6-second pause between beats. Each spoken phrase stays on a dark caption panel for its beat, with quieter music and cues. Downloaded gameplay uses a source at least 1080 pixels on each axis. When supplying a clip, check its native resolution before rendering.
+
 ## Local example
 
 ~~~powershell

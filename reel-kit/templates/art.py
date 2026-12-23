@@ -44,13 +44,20 @@ put(logo,brand,51,44,61/brand.width)
 label(logo,211,43,'Ascelstack',47,white,'georgia')
 logo.save('mark.png')
 for i,w in enumerate(words):
- t=w['text'].strip('“”').upper()
+ t=w['text']
  p=transparent(1080,244);d=ImageDraw.Draw(p)
- k=84
- while ft(k,bold).getlength(t)>670:k-=2
- fn=ft(k,bold);l,u,rr,b=d.textbbox((0,0),t,font=fn)
- for y,col,sw in [(10,'#000000',16),(0,'white',12)]:
-  d.text((540-(l+rr)/2,122-(u+b)/2+y),t,font=fn,fill=col,stroke_fill='#070911',stroke_width=sw)
+ tokens=t.split(); rows=[t]
+ if ft(55,bold).getlength(t)>720:
+  cut=min(range(1,len(tokens)),key=lambda i:abs(len(' '.join(tokens[:i]))-len(' '.join(tokens[i:]))))
+  rows=[' '.join(tokens[:cut]),' '.join(tokens[cut:])]
+ size=55
+ while max(ft(size,bold).getlength(row) for row in rows)>720:size-=1
+ font=ft(size,bold)
+ width=int(max(font.getlength(row) for row in rows))+60
+ height=len(rows)*65+24
+ d.rounded_rectangle((540-width//2,122-height//2,540+width//2,122+height//2),radius=24,fill=(14,24,40,244))
+ for row_index,row in enumerate(rows):
+  label(p,540,122+(row_index-(len(rows)-1)/2)*65,row,size,white)
  p.save('words/%02d.png'%i)
 Path('timing.json').write_text(json.dumps(dict(words=words,starts=starts,ids=ids)))
 
@@ -88,6 +95,6 @@ for t,hz in [(0,800),(4,990),(5.47,480),(6.16,220),(6.29,158),(11.5,600),(13.2,7
 music[-15500:]*=np.linspace(1,0,15500)[:,None]
 saveaudio('beat.wav',music);saveaudio('cues.wav',fx)
 saveaudio('narration.wav',mix)
-saveaudio('mix.wav',mix+music+fx)
+saveaudio('mix.wav',mix+music*.55+fx*.55)
 
 

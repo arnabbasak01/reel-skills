@@ -79,9 +79,14 @@ def gameplay(work, log, env, seconds):
             if not source.exists():
                 fresh=work/'download.mp4'
                 fresh.unlink(missing_ok=True)
-                run([DOWNLOADER,'--no-playlist','--ffmpeg-location',FF,'-f','bestvideo[protocol^=m3u8][width<=1080]/299','--download-sections',f'*{base}-{base+96}','--force-keyframes-at-cuts','-o',fresh,'https://www.youtube.com/watch?v='+video],work,log,env)
+                run([DOWNLOADER,'--no-playlist','--ffmpeg-location',FF,'-f','bestvideo[protocol^=m3u8][width>=1080][height>=1080]/bestvideo[width>=1080][height>=1080]','--download-sections',f'*{base}-{base+96}','--force-keyframes-at-cuts','-o',fresh,'https://www.youtube.com/watch?v='+video],work,log,env)
                 os.replace(fresh,source)
-            if float(probe(source)['format']['duration'])<offset+seconds:
+            metadata=probe(source)
+            if not any(stream.get('width',0)>=1080 and stream.get('height',0)>=1080 for stream in metadata['streams']):
+                failed.add(source)
+                claim.rmdir()
+                continue
+            if float(metadata['format']['duration'])<offset+seconds:
                 claim.rmdir()
                 continue
             run([FF,'-v','error','-y','-ss',offset,'-i',source,'-t',seconds,'-vf','fps=30,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1','-an','-c:v','libx264','-threads','6','-preset','veryfast','-crf','18','course.mp4'],work,log,env)

@@ -3,7 +3,7 @@ name: ascelstack-gameplay
 description: Render one Ascelstack Roblox tech reel locally from a short brief.
 ---
 
-Make one new Ascelstack tech reel from the topic or pick an unused everyday tech problem. Write 6–9 short beats, 48–65 spoken English words total. Open with a concrete mishap, show the fix, end with a question. Let each card show something the narration doesn’t say.
+Make one new Ascelstack tech reel from the topic or pick an unused everyday tech problem. Write 6–9 short beats, 35–52 conversational English words total, one short spoken phrase per beat. Open with a concrete mishap, show the fix, end with a question. Use native HD gameplay, calm narration and held phrase captions. Check that opening, middle and closing captions match the speech. Keep the established logo and caption positions.
 
 Plain text format, one line each:
 1. Cover title (max 40 characters).
