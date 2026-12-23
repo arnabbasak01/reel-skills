@@ -1,0 +1,7 @@
+numpy
+Pillow
+scipy
+kokoro-onnx
+soundfile
+static-ffmpeg
+yt-dlp

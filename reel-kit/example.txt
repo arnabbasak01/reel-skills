@@ -1,0 +1,9 @@
+Did my ticket vanish?
+One archived support ticket and a very confused customer. Give the team an Undo button before a tiny slip becomes a second support request. #Ascelstack #UXDesign #SupportTech
+Where did ticket forty two go? | receipt | SUPPORT INBOX | Ticket 42 | Waiting for a reply
+I meant to open it. My thumb hit archive. | error | WRONG TAP | Archived | Inbox now empty
+I looked in search. Then in settings. | blank | LOST TICKET | Where did it go? | Two minutes later
+Give that action a short undo window. | clock | AFTER ARCHIVE | Undo? | Show the option here
+Tap undo and put the ticket back in the inbox. | saved | ONE TAP | Ticket restored | Back in the queue
+No second ticket asking where the first ticket went. | coffee | SUPPORT DESK | One ticket is enough | Time for that reply
+What does your app let a stray thumb undo? | receipt | YOUR APP | Try a wrong tap | Can you undo it?

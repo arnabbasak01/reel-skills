@@ -1,0 +1,12 @@
+brief=json.loads(Path('brief.json').read_text('utf8'))
+def fitted(pic,x,y,value,size,color,width):
+ while size>14 and ft(size,bold).getlength(value)>width:size-=1
+ label(pic,x,y,value,size,color)
+for j,(_,icon,heading,title,detail) in enumerate(brief['scenes']):
+ pic=card(820,288,nav,35,sky)
+ art=Image.open(Path(__file__).parent/'icons'/f'{icon}.png').convert('RGBA')
+ pic.alpha_composite(art,(34,36))
+ fitted(pic,518,53,heading.upper(),30,sky2,490)
+ fitted(pic,518,135,title,50,white,498)
+ fitted(pic,518,220,detail,32,mint if j>=len(ids)//2 else yellow,490)
+ pic.save(f'cards/{j:02}.png')

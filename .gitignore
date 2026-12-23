@@ -1,0 +1,12 @@
+reel-kit/cache/
+reel-kit/.venv/
+reel-kit/models/
+reel-kit/bin/
+renders/
+__pycache__/
+*.pyc
+*.log
+*.mp4
+*.wav
+*.blend*
+.env
