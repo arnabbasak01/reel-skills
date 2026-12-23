@@ -28,6 +28,8 @@ Open this repository in Antigravity and invoke /ascelstack-gameplay with a topic
 
 The default Kokoro Heart voice uses 0.88 speed and a 0.6-second pause between beats. Each spoken phrase stays on a dark caption panel for its beat, with quieter music and cues. Downloaded gameplay uses a source at least 1080 pixels on each axis. When supplying a clip, check its native resolution before rendering.
 
+For reference-inspired non-meme reels, both skill entry points now support a storytelling mode: a 20–29 second hook/setup/reveal/fix/callback arc, natural 45–65 word narration, phrase-level captions, original animated Blender/vector cards when requested, and motion-led transitions. References provide pacing and visual grammar only; do not reuse their footage, voice, music or wording. Keep the official mark and Layered A inside portrait, 4:5 and square safe areas.
+
 ## Local example
 
 ~~~powershell
