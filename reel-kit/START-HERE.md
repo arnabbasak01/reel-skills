@@ -11,3 +11,6 @@ This kit is installed at C:\reelblender\reel-kit on your Windows laptop. Keep th
 **Usage** — Each model supplies only the short text brief. Rendering uses your hardware without AI API calls. Cached Roblox windows can be used offline. When all cached windows are used, the runner fetches another excerpt from the credited sources and records which part it used. The bundled source pool is finite. Keep the cache and its .used folders together. The kit depends on this laptop’s existing environments and is not a standalone Blender or voice-model installer.
 
 To restore the kit on this configured laptop, extract reel-kit into C:\reelblender and copy Antigravity/ascelstack-gameplay into the project’s .agents/skills folder if needed. Keep any newer .used folders when restoring. To try without any model, drag example.txt onto render.cmd.
+
+---
+Made by Arnab Basak

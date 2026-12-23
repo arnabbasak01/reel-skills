@@ -39,3 +39,6 @@ The default footage sources are credited in the output. Check the source terms b
 The logo and captions sit within centered portrait, 4:5 and square crops. Repost overlays can still cover them. Review crop previews before publishing.
 
 No API keys, generated videos, model weights or third-party gameplay are committed.
+
+---
+Made by Arnab Basak

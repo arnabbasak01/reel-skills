@@ -13,3 +13,6 @@ Plain text format, one line each:
 Choose icons from clock coffee headphones stars blank saved error receipt qr food cart. Keep label/headline/detail under 30/32/42 characters. Use a single line per row and no numbering.
 
 For “next”, scan recent episode folder names only. Save the brief as UTF-8 text in a temporary file. Run `C:\reelblender\reel-kit\render.cmd <quoted-absolute-brief-path>`. Wait for completion. Read the reported contact sheet and crop preview. Link the MP4, cover and credited caption. Inspect production.log only on failure.
+
+---
+Made by Arnab Basak
